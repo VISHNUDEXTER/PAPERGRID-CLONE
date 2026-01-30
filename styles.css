@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    background-color: #ffffff;
+}
+.navbar {
+    width: 100%;
+    height: 80px;
+    background: #0f0f0f;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 60px;
+    position: fixed;
+    
+}
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.nav-links {
+    display: flex;
+    gap: 40px;
+}
+.nav-links a{
+    text-decoration: none;
+    color: white;
+     font-size: 16px;
+    letter-spacing: 1px;
+    position: relative;
+}
+
+.main-images img {
+    width: 350px;
+    height: 350px;
+    margin: 70px 0 0 100px;
+}
+.main-images {
+    padding-top: 30px;
+    text-align: center;
+}
+.founder {
+    width: 100%;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 120px;
+    gap: 80px;
+}
+.founder img {
+    width: 394px;
+    height: 522px;
+    object-fit: cover;
+}
+.founder-text {
+    width: 40%;
+}
+
+.founder-text h2 {
+    font-size: 36px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.founder-text p {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.us {
+    padding: 14px 34px;
+    background: black;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.us:hover {
+    opacity: 0.8;
+}
+
+
+.contact {
+    width: 100%;
+    min-height: 90vh;
+    background: radial-gradient(circle at top, #1a1a1a, #000);
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+
+    text-align: center;
+}
+
+.contact h3 {
+    font-size: 22px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+
+.contact a {
+    color: #cfcfcf;
+    text-decoration: underline;
+    font-size: 18px;
+}
+
+.contact a:hover {
+    color: white;
+}
+
+
+.inst-icon {
+    margin-top: 20px;
+    font-size: 26px;
+  cursor  : pointer;
+}
+
+
+.footer-bottom {
+    
+    bottom: 20px;
+    font-size: 14px;
+    color: #ffffff;
+    letter-spacing: 0.5px;
+}
